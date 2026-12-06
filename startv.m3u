@@ -17,6 +17,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6a
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b0009dbd048d568da6770f2&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Başkalarının Hayatı 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bhb.jpg" group-title="STARTV Dizileri",TR: Başkalarının Hayatı 9. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b093ec1d048d568da677345&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Başkalarının Hayatı 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1920(58).jpg" group-title="STARTV Dizileri",TR: Başkalarının Hayatı 10. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b127e19d048d568da6776a6&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Tuzlu Kahve 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bugra.jpg" group-title="STARTV Dizileri",TR: Tuzlu Kahve 1. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6a97c234a46e38b3a3925061&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Tuzlu Kahve 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fd.png" group-title="STARTV Dizileri",TR: Tuzlu Kahve 2. Bölüm
@@ -3177,489 +3179,137 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65145&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Yıldızlar Şahidim 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/03640abc4badb951b27395c6.jpg" group-title="STARTV Dizileri",TR: Yıldızlar Şahidim 4. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65291&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6cc86e124effa57559d7defb.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 1. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44741_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/33d64dad4c33b8cb4172fca7.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 2. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44763_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2368e1a14b92be40b03d508c.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 3. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44777_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/78aa1cd94df0b6ed46e430f9.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 4. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44783_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/958c6647418db12b4553abd9.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 5. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44784_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5f6c5f194c75a86f614ff671.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 6. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44839_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e8966c16408f900022fe3bc4.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 7. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44877_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b539646b4d1e845b8a60e7b3.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 8. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44889_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6db3c09447f595016b0559a7.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 9. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44919_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/eed4ef9b45d6a3e6f82d5d64.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 10. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44960_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/66b9129244029d2d97c82e1d.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 11. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45025&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9e64a4204493bb66de8ed8d3.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 12. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45074&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fd03bbe943af97bd98b0c7e2.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 13. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45075&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 14. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9fefd1d74ff98abf34994aa0.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 14. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45117&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 15. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/577ffaac473cbcc2c68238c7.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 15. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45158&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 16. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/eb4b42f24dd5ad8e7eb374b6.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 16. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45198&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 17. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f7b76f5e4149bb865dc29cca.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 17. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45237&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 18. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5c63993e4de8b588464dd991.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 18. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45260&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 19. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/46cce39c4b398a5f1548bd11.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 19. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45277&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 20. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/55e3954c406fb6c855e04e16.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 20. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45325&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 21. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/687452714c009d0e5fe65405.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 21. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45371&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 22. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0d042a364dcea68c19c2cafa.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 22. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45408&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 23. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c101854542c5ab45d01f4851.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 23. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45424&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 24. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/450bd76447d496313d146e88.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 24. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45448&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 25. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c46123aa40b0af0fc3cb99d8.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 25. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45449&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 26. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1403cc904c36af3cd6280c97.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 26. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45592&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 27. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d12b429b487a8ffbbaec920b.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 27. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45624&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 28. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/99f942454edc8ae23bdee894.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 28. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45656&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 29. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6239d92a4ce2a60c969389f8.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 29. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45660&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 30. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9947d5724c7bb7d61bcedfeb.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 30. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45661&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 31. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4ec8f95744c58b73f6b7ab15.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 31. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45789&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 32. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1866d56d46f8ae065de69c2f.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 32. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45816&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 33. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8e394cf446128a5d5ae384fb.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 33. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45823&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 34. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1c4f1f8b4580a2bd97bc72e2.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 34. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45869&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 35. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/22690936447aa661221feb22.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 35. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45896&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 36. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c82086864696be97a31d5eb5.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 36. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45969&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 37. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6b068ed743469b7decd2c7b7.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 37. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46006&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 38. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7fa9db6b4b5dba93ec522481.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 38. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46027&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 39. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b7c912bf4fdeb3f9e2fbdd61.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 39. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46062&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 40. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/dc302d6740619b1da70fd5ce.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 40. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46084&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 41. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b41c41e5402ca7f74b76503c.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 41. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46167&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 42. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/dbef8fef4080871471b4fffc.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 42. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46194&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 43. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/45879da24ceca8d7a2c0595f.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 43. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46218&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 44. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/84c1bb204694a5e9d2fcd803.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 44. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46236&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 45. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/97c13b704d9196ba70a6ca63.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 45. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46257&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 46. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ac2265d24152a38919b2d26f.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 46. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46353&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 47. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0f929a894b2d9eea5b93babf.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 47. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46385&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 48. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4493196245f5b00296e7a46b.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 48. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46405&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 49. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4332519f452c9b97c98c2b26.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 49. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46424&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 50. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fea05ccc466ea9982c3edc00.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 50. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46447&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 51. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9344170d466193d9dba34974.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 51. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46532&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 52. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/151ccd8f41e3a62e4f6a816c.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 52. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46560&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 53. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a81670cc49dda65883f4fa7b.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 53. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46587&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 54. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/29c791a24736a2acc39ca48c.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 54. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46608&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 55. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d468de21439ebbe5ed5965bb.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 55. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46650&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 56. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3e69367a41178f19b1a91349.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 56. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46737&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 57. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/91d6874146bb9f851bf4bfd4.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 57. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46758&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 58. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c2efd3714bd5b06c81e3a450.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 58. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46777&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 59. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/af2a26f2401a99988f3d8f53.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 59. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46813&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 60. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b4530371428fbf8089b6170f.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 60. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46850&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 61. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e59ac6264b849c6a70a7b5cf.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 61. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46895&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 62. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cc6f68284693a2f84e2cbdeb.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 62. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46930&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 63. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/41ea75b44bf3b66c5a351938.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 63. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46950&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 64. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bf2b6a494a21b8364a620b28.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 64. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46977&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 65. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/518738074178a0af9a96b0b9.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 65. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46998&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 66. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/808e90444519b1eed24f6ba7.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 66. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47070&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 67. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d51cf3ed44d2a426ae9031d2.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 67. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47086&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 68. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4de0d34a45348383788d8f52.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 68. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47112&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 69. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3be8357a404e8912e60a3c07.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 69. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47131&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 70. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ea9f509d4c2a856db2ed4ec5.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 70. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47156&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 71. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/74b59eb04687bc60bfaa3d6b.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 71. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47216&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 72. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a21f88844d059b262fb60073.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 72. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47234&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 73. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3bb09a51455ea7e80836c8de.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 73. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47254&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 74. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ae6c16fe4a02ae5f7b57b63b.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 74. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47276&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 75. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b7029fae436090a75d6e40c9.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 75. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47300&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 76. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c2424e8c499084c189278e5c.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 76. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47350&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 77. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1e83380e4f24b4bce863f779.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 77. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47368&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 78. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e25901334a9497705a8a2e60.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 78. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47369&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 79. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/17911dbc4914840015e0fe6d.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 79. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47402&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 80. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/065260ec4baaba1f7f9d0997.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 80. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47472&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 81. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0731f9874df0a01c2479505c.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 81. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47495&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 82. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bc193b3e40aaafdb60e59888.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 82. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47497&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 83. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cb6cb92b46fa932f79eec46c.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 83. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47526&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 84. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ca22e0794edb86e5d1c7ab88.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 84. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47537&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 85. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/aeca07ce43668df0f8ecf4f1.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 85. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47572&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 86. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e9620a02457cb099abd25e9c.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 86. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47607&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 87. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/134dac20425cb2cb166b8b11.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 87. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47615&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 88. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ecef3cc848de91928cc4cd78.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 88. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47641&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 89. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5fa11040455fad6b76a04f33.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 89. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47648&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 90. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4f1883be4664a1948ccb6eb1.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 90. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47716&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 91. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2d8576d146d092daa9fb7698.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 91. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47743&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 92. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b20d38b44b2298085619ad09.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 92. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47749&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 93. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0078e1424e79832c870d7497.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 93. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47758&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 94. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/046c00d34c98a7d45b512191.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 94. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47768&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 95. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/854fa286420babc3c592070d.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 95. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47826&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 96. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6451815b42939cf152aaafc0.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 96. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47840&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 97. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4fd48b8e4144919994c9f993.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 97. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47842&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 98. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/50bbcd974b8aa0a2576c6fc3.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 98. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47868&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 99. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/998be9944ed0a67d7e0afd1c.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 99. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47876&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 100. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7df37ee34a8d810aadcf8b3b.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 100. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47916&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 101. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8617a4e24cc8a8a07d6490b2.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 101. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47935&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 102. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cc7a59764b7d8cf77692ebf8.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 102. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47949&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 103. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a1491fee4e72a2cfedfdf8a4.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 103. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47957&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 104. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/adaf232444a48489c5f30536.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 104. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47987&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 105. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1cac130e4979ae8a59ae0ac4.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 105. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48036&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 106. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/115d8da3469aa90e99a3f49e.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 106. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48051&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 107. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/92c328df4fc6af3c46add60e.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 107. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48066&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 108. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4f1c873b4dbf9cb64c6ed0b1.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 108. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48082&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 109. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ca49563c401d9b16f9b45c5a.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 109. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48115&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 110. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6c6876194f5db8fde1232be0.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 110. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48163&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 111. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2b8e34c9455688cadf7d468b.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 111. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48183&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 112. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9c084bac46baa07f8789c3fc.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 112. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48200&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 113. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a5af1a234de582c2eacdc390.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 113. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48225&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 114. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/dd54e3ee41ca969e6b8d26de.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 114. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48242&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 115. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a9fabf2141d4bca9f948670b.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 115. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48295&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 116. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e4839a3a4008afeddc8131dc.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 116. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48323&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 117. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ac73bdd94f698018baf00f78.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 117. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48336&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 118. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a8a6e879409483117ad799bd.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 118. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48381&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 119. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/dfb660b44480bcf2b93f094a.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 119. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48401&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 120. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c19bcaaf4924b4812ce1fe53.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 120. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48458&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 121. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e66b2854422696e8e1857821.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 121. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48482&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 122. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3f5a014b4550b20bb21a7f26.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 122. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48509&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 123. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bf3d8cf54155957fc892dddc.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 123. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48526&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 124. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ccea167346fc969088a2fccc.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 124. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48550&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 125. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2e1dfe614ad6968c011d2f57.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 125. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48612&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 126. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8cde84014371b1a82426c37f.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 126. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48633&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 127. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7c45c0494453903aa139d9a8.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 127. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48658&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 128. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6d4e8df341a4aeeb7d5ea269.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 128. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48678&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 129. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/56b18a3d43878795acf726aa.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 129. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48708&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 130. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1e5d75af451c924ad382a877.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 130. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48780&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 131. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7a87635f48dfbcd09dd08639.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 131. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48809&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 132. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a6f9ebef40669975b81a71dd.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 132. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48817&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 133. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ed38080141638352dfdccf35.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 133. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48840&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 134. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4bfa40104fc3ad301be33d18.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 134. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48876&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 135. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3f64c72c46a18df69c075842.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 135. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48943&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 136. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4b09321a405ea1c8bdb16ff0.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 136. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48962&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 137. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cc747ee64df58be52a87f3c5.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 137. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_48979&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 138. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/71d7aefa4e3e83c36fc4db82.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 138. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49001&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 139. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/05c5dca447bd876de2b1502d.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 139. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49027&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 140. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bcfd24ab4148be1458ba5912.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 140. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49077&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 141. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/28534270406aaca1d3779426.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 141. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49095&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 142. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/71af389a405d898aef7a38ba.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 142. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49107&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 143. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a6c704be4455adc61a31e1e0.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 143. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49137&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 144. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4d74a6184354902d8f9184d8.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 144. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49157&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 145. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/db03e5864da2bac64852b77d.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 145. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49218&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 146. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9cd2ab034fd6b82513b1bf78.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 146. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49234&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 147. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b26208b74f97838e1daf69cc.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 147. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49255&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 148. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/794100fd4e2d97bc83bd8736.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 148. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49278&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 149. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7d2c9fb343cb846854c261ed.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 149. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49312&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 150. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d472bf574c689ec81da6abfb.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 150. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49389&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 151. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c0f47a7e4b2caf739d458454.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 151. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49409&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 152. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6e35ac574ac3a6a49ddbf605.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 152. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49433&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 153. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d72681164c5ab2ecd6aafef1.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 153. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49459&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 154. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/60cb12e047bc89e4c5f10075.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 154. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49488&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 155. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f9edc7c0455fae6b07e98109.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 155. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49555&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 156. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/683610e4456cbb03407a3d80.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 156. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49575&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 157. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/cfe9f4794ab09ea9db0c4d20.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 157. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49580&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 158. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ee3492124b7db43088ba89c6.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 158. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49599&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 159. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5e9cfeef4c1bb28cae2e7073.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 159. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49649&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 160. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/76f3418641d9bbd8611d46e1.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 160. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49713&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 161. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8796d20d48a4b8b89a36f1c4.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 161. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49728&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 162. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0937ca834de496fd16cf90b8.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 162. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49738&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 163. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3b1c646b438492efa44ea75c.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 163. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49776&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 164. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5964bbf441f88aa8fe7742be.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 164. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49817&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 165. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f0e9683d47e2b1a5898eab60.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 165. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49869&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 166. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/afac20c54871b255b0ee65d3.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 166. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49897&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 167. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/62805b374ef1abf58123950e.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 167. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49911&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 168. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f57c9d0548358ea0c23dad8f.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 168. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49942&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 169. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/410540864049b89b756d85eb.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 169. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_49985&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 170. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9ab2886246e3b07d08724349.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 170. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50007&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 171. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d3e505ca48cf9699e90701e6.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 171. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50037&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 172. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/892665d54c8e8ea4dafead80.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 172. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50065&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 173. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d5a82d974832aa68c3bdc7c6.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 173. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50079&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 174. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9ec3c55241ed82a21d092a0d.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 174. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50104&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 175. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5760cd2d42a3b5a7dfaf08cd.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 175. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50105&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 176. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e22969ff40edad81bee6033c.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 176. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50128&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 177. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c696e02e4856b8095bbf823a.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 177. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50140&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 178. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ddc71d534d9e91ba6a79b621.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 178. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50169&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 179. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/373ff436445fb2140c6205b7.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 179. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50209&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 180. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c42464cb407ab4478d0ef7a3.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 180. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50257&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 181. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4c0a3ddd4442951dc01310a0.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 181. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50277&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 182. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5ea5da5a40a19623b7875f86.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 182. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50291&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 183. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/43e5d38e483c81566cd5de21.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 183. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50308&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 184. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/933f5f1e411d8c279ad8a239.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 184. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50336&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 185. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c0f915ea41ffbdf09b9bab6d.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 185. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50375&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 186. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/41d74a304e799226f25d1a69.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 186. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50397&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 187. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/222ea4dd4b2cb5a27f1b0152.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 187. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50404&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 188. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2129d3524979a5b357bc6ec4.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 188. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50430&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 189. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f4fdf6784b10a027bc09c523.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 189. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50449&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 190. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5a7f34e44c9c9c0596f41a53.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 190. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50483&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 191. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b566c35b47d0adc465ed73cc.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 191. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50501&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 192. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/284cb03b48da984c95830c73.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 192. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50514&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 193. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/df4852d84156a7116a5c9797.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 193. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50529&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 194. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0cc2ca7745039e0a00408efa.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 194. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_50569&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 195. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/961732254528addacd9c0d59.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 195. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51339&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 196. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/16ce991446b88e1a5e794b98.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 196. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51351&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 197. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d686cc0b4bcc8db513d0242e.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 197. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51359&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 198. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/69de4771441cae161465749f.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 198. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51366&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 199. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/edfdf57444d1805f269613a9.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 199. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51367&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Aşkın Bedeli 200. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4a815a6f4d8e9662cc89146d.jpg" group-title="STARTV Dizileri",TR: Aşkın Bedeli 200. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_51393&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2480c8e347139d08ea5912aa.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 1. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44059&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4f633f164020a3caa9025c8d.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 2. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44127&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a333348e4dd2a14854d9ed0a.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 3. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44224&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f4a52d0241b5b4a896ef6549.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 4. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44305&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4b1dfc174da78edc45d9c341.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 5. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44396&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/534505e9484d88076902a059.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 6. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44464&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fb4c4c584f63a33d763d4c1c.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 7. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44540&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/27c12f554be3832ac20d1975.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 8. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44596&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6ca1b75844349d3089f783e7.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 9. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44634&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2438caf04caa8b78cf4204c4.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 10. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44692&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c9b23453492f9dffa9e30739.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 11. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44748&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5f2a931a49cd9a8fb0ea5db2.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 12. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_44932&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/da1fc60e4d9e81bae7109057.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 13. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45129&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 14. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/653d7d804552a4c6e8f8fb92.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 14. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45303&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 15. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3a8f664c4bf5af145b5722b0.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 15. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45477&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 16. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5c023e594ed8a10e468754df.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 16. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45635&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 17. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8e41f0fc4436af3afecd41c6.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 17. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_45866&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 18. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/887c89c94a8eaa977173b12e.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 18. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46013&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 19. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f30233cc466e8a696d42d843.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 19. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46195&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 20. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6c078ee14826a490d6e4f851.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 20. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46436&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 21. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ed3bad6541a48477657fc069.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 21. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46628&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 22. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/66b536db4281863284d2b234.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 22. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46825&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 23. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6550fbdf4268b5285c439c2e.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 23. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_46945&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 24. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/277f0a5c49319c48e9f70d9c.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 24. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47088&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Benim Hala Umudum Var 25. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/733e86a942a6abc3aa44f596.jpg" group-title="STARTV Dizileri",TR: Benim Hala Umudum Var 25. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_47289&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayatımın Rolü 1.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/20e8ff1745ff83f61aad312c.jpg" group-title="STARTV Dizileri",TR: Hayatımın Rolü 1.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_36926_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayatımın Rolü 2.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/20e3b3434c88b2112a73c716.jpg" group-title="STARTV Dizileri",TR: Hayatımın Rolü 2.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37048_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayatımın Rolü 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b27ac64f4e09baef92f4830a.jpg" group-title="STARTV Dizileri",TR: Hayatımın Rolü 3. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37149_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayatımın Rolü 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/66e945034a8a98f2f9170127.jpg" group-title="STARTV Dizileri",TR: Hayatımın Rolü 4. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37257_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayatımın Rolü 6.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d29eba7c40f4a362473e9c97.jpg" group-title="STARTV Dizileri",TR: Hayatımın Rolü 6.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37499_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayatımın Rolü 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7cfd0f4c4a0ea5f4faf9c002.jpg" group-title="STARTV Dizileri",TR: Hayatımın Rolü 7. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37699_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayatımın Rolü 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/708a682d48378b0be9c7aad1.jpg" group-title="STARTV Dizileri",TR: Hayatımın Rolü 8. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37766_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayatımın Rolü 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3476da374e1784e1fe120b58.jpg" group-title="STARTV Dizileri",TR: Hayatımın Rolü 9. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_37848_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayatımın Rolü 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/137cce3946a2ab2be0be74bb.jpg" group-title="STARTV Dizileri",TR: Hayatımın Rolü 11. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_38101_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayatımın Rolü 14. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/56bcec6c48488efdc1d6207b.jpg" group-title="STARTV Dizileri",TR: Hayatımın Rolü 14. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_38820_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayatımın Rolü 15. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d7bbd3834630b25c8d3c3c33.jpg" group-title="STARTV Dizileri",TR: Hayatımın Rolü 15. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_38983_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayatımın Rolü 17. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ae3b722a444d933f8b8ff441.jpg" group-title="STARTV Dizileri",TR: Hayatımın Rolü 17. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_39309_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayatımın Rolü 18. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/298a8ec345719fadfe706951.jpg" group-title="STARTV Dizileri",TR: Hayatımın Rolü 18. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_39499_p1&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayatımın Rolü 19. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f463fefe4470bac9c436c80b.jpg" group-title="STARTV Dizileri",TR: Hayatımın Rolü 19. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_39603&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Maskeli Balo 1.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6bf827d84ce291677abe8b76.jpg" group-title="STARTV Dizileri",TR: Maskeli Balo 1.Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30210&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Maskeli Balo 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/18fc88fc41009272ac8a7631.jpg" group-title="STARTV Dizileri",TR: Maskeli Balo 2. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30231&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Maskeli Balo 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/055e3ed94b5785126643fc28.jpg" group-title="STARTV Dizileri",TR: Maskeli Balo 3. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30234&SecretKey=NtvApiSecret2014*&.m3u8
-#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Maskeli Balo 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5ce707c74a65b517cc15cc68.jpg" group-title="STARTV Dizileri",TR: Maskeli Balo 4. Bölüm
-https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_30241&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c640fae4496a85a6ab3b10dd.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 1. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63194&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/16df304a4180a718917d7785.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 2. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63283&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/884b07004c999224c71b7988.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 3. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63413&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6d6211ac4b27bea93dd3b973.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 4. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63510&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4f7268734abea945433717f1.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 5. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63643&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/effaaec94e1f97950db9a0ea.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 6. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63774&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d3782c1a44e3b09b1ef26bbe.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 7. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63925&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a405cec44adbaa3da3d08c99.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 8. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64059&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e6781ef248b3a87d53261041.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 9. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64193&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 10.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/086b582a416f9133f8ee8fb0.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 10.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64416&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bce078f24666b39257ce51af.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 11. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64588&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/656d051d418990077eace5e0.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 12. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64658&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/29a60d8043318a4ace61599b.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 13. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64796&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 14. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/5f0be37546c1a9d9a28c8944.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 14. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64907&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 15. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f89d1cae429aa474b8cef3e6.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 15. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65043&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 16. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d9eaae4f472b8fedafcc5ced.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 16. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65156&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 17. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/70ec26234834878225c1507d.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 17. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65298&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 18. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c665b2f449c99db3b4776d75.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 18. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65420&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 19. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/f98c6aee4340bff4ac437ebc.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 19. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65547&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 20. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/97555a5d4976a437a64a231b.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 20. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65658&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 21. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c245aa284834a11bbf5957bc.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 21. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65790&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 22. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/495ef1874eb0a994fcfbb6bf.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 22. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65928&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 23.Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ffa9832543a38e2b2ba390cc.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 23.Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_66053&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 24. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0a80bda04d52a252657425db.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 24. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_66241&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 25. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/eb09ed384ea98117531d8257.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 25. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_66533&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Hayat Bazen Tatlıdır 26. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/81792c304bb8ad485f8d91a4.jpg" group-title="STARTV Dizileri",TR: Hayat Bazen Tatlıdır 26. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_66679&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6d2ad7fb4d74bb0c302fcb2f.jpg" group-title="STARTV Dizileri",TR: Anne 1. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63354&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/42fc0d0b4025a84b872bb7bb.jpg" group-title="STARTV Dizileri",TR: Anne 2. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63463&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/686f947942949a3cac7dc6c7.jpg" group-title="STARTV Dizileri",TR: Anne 3. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63532&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/181938d843b381bdc92f90d9.jpg" group-title="STARTV Dizileri",TR: Anne 4. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63723&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c4c8afd9427e962cc0dd5c70.jpg" group-title="STARTV Dizileri",TR: Anne 5. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63806&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/34990f934c57a9c256e20a1c.jpg" group-title="STARTV Dizileri",TR: Anne 6. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_63985&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e23d17504190b8b20ba69204.jpg" group-title="STARTV Dizileri",TR: Anne 7. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64125&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ac8788e5498783b3efbe629f.jpg" group-title="STARTV Dizileri",TR: Anne 8. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64238&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 9. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c5c8864c49888074df365cba.jpg" group-title="STARTV Dizileri",TR: Anne 9. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64355&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9b2e70a844ffa30637b78c30.jpg" group-title="STARTV Dizileri",TR: Anne 10. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64491&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/e3dfb2984744bf5a53036ddd.jpg" group-title="STARTV Dizileri",TR: Anne 11. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64736&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 12. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c4b96d604e8dbc9b95f36920.jpg" group-title="STARTV Dizileri",TR: Anne 12. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64856&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 13. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7a3370d94b5db948fa246f8f.jpg" group-title="STARTV Dizileri",TR: Anne 13. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_64963&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 14. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/d8f11b5e4a159265f339e6d7.jpg" group-title="STARTV Dizileri",TR: Anne 14. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65105&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 15. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/8a56eed146d7b559d85d3b50.jpg" group-title="STARTV Dizileri",TR: Anne 15. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65219&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 16. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/833330004967adccf6f99084.jpg" group-title="STARTV Dizileri",TR: Anne 16. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65322&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 17. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/9142dcda4101886b65f273b8.jpg" group-title="STARTV Dizileri",TR: Anne 17. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65488&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 18. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3b538da54d9296639e465ea8.jpg" group-title="STARTV Dizileri",TR: Anne 18. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65571&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 19. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/a77b499f4007a42ffa14acf9.jpg" group-title="STARTV Dizileri",TR: Anne 19. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65694&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 20. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/7c778df84be091a675e76550.jpg" group-title="STARTV Dizileri",TR: Anne 20. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65856&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 21. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2c92880f4ee198240bf07efb.jpg" group-title="STARTV Dizileri",TR: Anne 21. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_65939&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 22. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3333210f42338d69cad9e1e2.jpg" group-title="STARTV Dizileri",TR: Anne 22. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_66080&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 23. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/0dc07f5548259b81f5a048f4.jpg" group-title="STARTV Dizileri",TR: Anne 23. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_66300&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 24. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/2e6522f24accb1da829787b8.jpg" group-title="STARTV Dizileri",TR: Anne 24. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_66439&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 25. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c6f9ef784c63891bddaa1307.jpg" group-title="STARTV Dizileri",TR: Anne 25. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_66549&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 26. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/56ffb3644f81b3c41dddad37.jpg" group-title="STARTV Dizileri",TR: Anne 26. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_66653&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 27. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/979fe0524fb1b4f3a902a9b8.jpg" group-title="STARTV Dizileri",TR: Anne 27. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_66829&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 28. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/274c233045dc8990bb991ec9.jpg" group-title="STARTV Dizileri",TR: Anne 28. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_66960&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 29. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/79e42ce14bddb860e8e9a248.jpg" group-title="STARTV Dizileri",TR: Anne 29. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_67176&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 30. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/6059fc2e45c5b567a6c8acb9.jpg" group-title="STARTV Dizileri",TR: Anne 30. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_67355&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 31. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/b420b32c45f98e082e533a0b.jpg" group-title="STARTV Dizileri",TR: Anne 31. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_67454&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 32. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c1557b5e4392a61d8d8463c0.jpg" group-title="STARTV Dizileri",TR: Anne 32. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_67696&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Anne 33. Bölüm 'Final'" tvg-logo="https://media.startv.com.tr/star-tv/images/458081084820b429f79e6be3.jpg" group-title="STARTV Dizileri",TR: Anne 33. Bölüm 'Final'
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_67784&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/23019d644462a70fedf9e464.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 1. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62272&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/4e0ed58c4fea99dd7bbb5c80.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 2. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62382&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 3. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/c0349dc64fafabad628246f1.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 3. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62461&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 4. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/3bfd10bc4c6599da6d9398d9.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 4. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62506&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 5. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/60e111c74517b1e818125c48.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 5. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62574&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 6. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/44a9301b4d5981f8330303ad.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 6. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62628&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 7. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/ade51ec245278d5d344fa16a.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 7. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62662&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Şahane Damat 8. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/186da12b49b4970711c1e57c.jpg" group-title="STARTV Dizileri",TR: Şahane Damat 8. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_62705&SecretKey=NtvApiSecret2014*&.m3u8
