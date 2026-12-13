@@ -19,6 +19,8 @@ https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b093ec1d048d568da677345&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Başkalarının Hayatı 10. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/1920(58).jpg" group-title="STARTV Dizileri",TR: Başkalarının Hayatı 10. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b127e19d048d568da6776a6&SecretKey=NtvApiSecret2014*&.m3u8
+#EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Başkalarının Hayatı 11. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/baska-b246lpom.jpg" group-title="STARTV Dizileri",TR: Başkalarının Hayatı 11. Bölüm
+https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6b1baf2cbd2a1d5e0ac32b4b&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Tuzlu Kahve 1. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/bugra.jpg" group-title="STARTV Dizileri",TR: Tuzlu Kahve 1. Bölüm
 https://dygvideo.dygdigital.com/api/redirect?PublisherId=1&ReferenceId=StarTV_6a97c234a46e38b3a3925061&SecretKey=NtvApiSecret2014*&.m3u8
 #EXTINF:-1 tvg-id="vod.tr" tvg-name="TR: Tuzlu Kahve 2. Bölüm" tvg-logo="https://media.startv.com.tr/star-tv/images/fd.png" group-title="STARTV Dizileri",TR: Tuzlu Kahve 2. Bölüm
